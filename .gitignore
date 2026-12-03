@@ -1,0 +1,28 @@
+# このリポジトリは Unity プロジェクトの Assets/RelicDive に置くフォルダそのもの。
+# Unity が自動で作るファイルや OS のゴミファイルは含めない。
+
+# Unity が自動生成する .meta（コードとフォントは名前で読み込むので不要）
+*.meta
+
+# Unity プロジェクト一式をここに置いてしまった場合の保険
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.unitypackage
+
+# エディタ
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
